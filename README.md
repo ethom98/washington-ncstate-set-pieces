@@ -90,8 +90,6 @@ Across set-piece situations, Washington consistently emphasized:
 - **Second-ball dominance** in central areas  
 - **Delivery variation** once patterns were recognized by the opposition  
 
-![Set-piece trends](assets/images/set_piece_trends.png)
-
 ---
 
 ## Coaching Takeaways
