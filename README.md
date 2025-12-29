@@ -39,7 +39,7 @@ Washington repeatedly committed **four to five runners toward the near-post zone
 
 ![Near-post overload](assets/images/near_post_overload.png)
 
-[▶ Video clip – Near-post overload (Corners 1–2)](assets/video/near_post_overload.mp4)
+[▶ Video clip – Near-post overload (Corners 1–2)](https://streamable.com/6f3y00)
 
 ---
 
@@ -50,7 +50,7 @@ As the match progressed, Washington introduced **decoy movements toward the near
 
 ![Decoy runs and second balls](assets/images/decoy_runs_second_balls.png)
 
-[▶ Video clip – Decoy runs & second balls (Corner 3)](assets/video/decoy_runs_second_balls.mp4)
+[▶ Video clip – Decoy runs & second balls (Corner 3)](https://streamable.com/3mwlrt)
 
 ---
 
@@ -61,7 +61,7 @@ After multiple near-post routines, Washington adjusted by targeting the **back-p
 
 ![Back-post adjustment](assets/images/back_post_adjustment.png)
 
-[▶ Video clip – Back-post adjustment (Corner 4)](assets/video/back_post_adjustment.mp4)
+[▶ Video clip – Back-post adjustment (Corner 4)](https://streamable.com/1a4o34)
 
 ---
 
@@ -72,7 +72,7 @@ In contrast to lofted deliveries, Washington also utilized a **low, driven ball 
 
 ![Low near-post variation](assets/images/low_near_post.png)
 
-[▶ Video clip – Low near-post variation (Corner 5)](assets/video/low_near_post.mp4)
+[▶ Video clip – Low near-post variation (Corner 5)](https://streamable.com/og2b2c)
 
 ---
 
